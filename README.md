@@ -13,8 +13,3 @@ Two interactive, zoomable graphs built from the decompiled game scripts.
 Limits: the relations are read from code structure and are not verified in game. Only `cEgo` and `player` calls with a literal room number are drawn. Moves to a room held in a variable are not. "Conditional" is a heuristic based on the surrounding `if`, not a verified in-game result.
 
 This is an unofficial fan tool. It contains no game assets, only room numbers and short script condition snippets.
-
-## Publish on GitHub Pages
-
-1. Put `index.html` at the root of a repository.
-2. Settings, then Pages, then deploy from the `main` branch, `/ (root)`.
